@@ -2,7 +2,7 @@ Last modified: March 3rd, 2022
 
 ## 1. Why and how do we collect your data?
 
-Slensky mainly provides an automated application for chat and social platforms, (the "Service") and is operated by The Slensky Team (the "Team", "we", "us") for users of the Service (“you”). This Privacy Policy sets forth our policy with respect to information that is collected from users of the Service. Under applicable law, The Aero Team is the "data controller" of personal data collected throughout your usage of the Service.
+Slensky mainly provides an automated application for chat and social platforms, (the "Service") and is operated by The Slensky Team (the "Team", "we", "us") for users of the Service (“you”). This Privacy Policy sets forth our policy with respect to information that is collected from users of the Service. Under applicable law, The Slensky Team is the "data controller" of personal data collected throughout your usage of the Service.
 
 ## 2. What information do you collect?
 
